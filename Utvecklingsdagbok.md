@@ -3,3 +3,12 @@
 Försökte få github och vagrant att funka.
 Började med att det gick bra men eftersom att det stod master var jag tillsagd att börja om.
 När jag gjorde det på “rätt” sätt funkade det inte istället. Får inga felmeddelande men det som bör hända händer inte.
+
+12/4
+Fixade vagrant och bios för det var tydligen problemet som gjorde att ja inte kunde starta vagrant.
+Fixade mappstrukturen
+Synkade github
+Började med projektplaneringen mer ingående
+Nästa gång ska jag färdigställa min planering samt påbörja kodningen
+Jag kommer nog f problem med koden eftersom att jag inte är helt säker på vad jag behöver än. Därför ska jag först göra en todo list så att jag får en bättre uppsyn.
+
