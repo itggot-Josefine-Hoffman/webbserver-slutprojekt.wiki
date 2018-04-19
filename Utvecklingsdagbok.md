@@ -10,6 +10,7 @@ Fixade mappstrukturen
 Synkade github
 Började med projektplaneringen mer ingående
 Nästa gång ska jag färdigställa min planering samt påbörja kodningen
-Jag kommer nog f problem med koden eftersom att jag inte är helt säker på vad jag behöver än. Därför ska jag först göra en todo list så att jag får en bättre uppsyn.
+Jag kommer nog få problem med koden eftersom att jag inte är helt säker på vad jag behöver än. Därför ska jag först göra en todo list så att jag får en bättre uppsyn.
 
 19/4
+Skapade inloggningssidan med både registrering och inloggning. Skapade en enkel css med bakgrundfärg och flex. Såg till att fixa mappstrukturen och alla filer jag behöver. 
