@@ -12,3 +12,4 @@ Började med projektplaneringen mer ingående
 Nästa gång ska jag färdigställa min planering samt påbörja kodningen
 Jag kommer nog f problem med koden eftersom att jag inte är helt säker på vad jag behöver än. Därför ska jag först göra en todo list så att jag får en bättre uppsyn.
 
+19/4
