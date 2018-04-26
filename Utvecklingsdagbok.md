@@ -18,4 +18,4 @@ Skapade inloggningssidan med både registrering och inloggning. Skapade en enkel
 26/4
 Skapade rätt id och sånt till DB. Hade glömt det och därför funkade det inte att skapa användare.
 Gjorde ett ER-diagram
-Nästa gång ska jag jobba på sidan man kommer till när man har loggat in
+Nästa gång ska jag jobba på sidan man kommer till när man har loggat in och göra css snyggare
