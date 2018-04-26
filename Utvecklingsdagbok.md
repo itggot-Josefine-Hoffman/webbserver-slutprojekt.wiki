@@ -16,4 +16,6 @@ Jag kommer nog få problem med koden eftersom att jag inte är helt säker på v
 Skapade inloggningssidan med både registrering och inloggning. Skapade en enkel css med bakgrundfärg och flex. Såg till att fixa mappstrukturen och alla filer jag behöver. 
 
 26/4
-Skapade rätt id och sånt till DB. Gjorde ett ER-diagram
+Skapade rätt id och sånt till DB. Hade glömt det och därför funkade det inte att skapa användare.
+Gjorde ett ER-diagram
+Nästa gång ska jag jobba på sidan man kommer till när man har loggat in
